@@ -1,0 +1,7 @@
+{
+  "name": "Urban Explorer - AI Guided Walking Tours",
+  "description": "Discover famous cities through AI-powered historical and architectural walking tours, featuring hidden gems and historical reconstructions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
